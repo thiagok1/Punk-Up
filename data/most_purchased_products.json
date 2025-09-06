@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "name": "Jaqueta Punk de Couro",
+        "price": 350.00,
+        "description": "Jaqueta de couro sintético com spikes e tachinhas para um visual punk autêntico.",
+        "image": "./src/img/products/jaqueta_punk.jpg",
+        "category": "roupa",
+        "sizes": ["P", "M", "G", "GG"],
+        "colors": ["Preto"]
+    },
+    {
+        "id": 2,
+        "name": "Camiseta Gótica Caveira",
+        "price": 120.00,
+        "description": "Camiseta de algodão com estampa detalhada de caveira e detalhes rasgados.",
+        "image": "./src/img/products/camiseta_caveira.webp",
+        "category": "roupa",
+        "sizes": ["P", "M", "G", "GG", "XG"],
+        "colors": ["Preto", "Vermelho"]
+    },
+    {
+        "id": 4,
+        "name": "Bota Coturno Emo",
+        "price": 400.00,
+        "description": "Coturno de couro legítimo com cadarço longo e solado tratorado.",
+        "image": "./src/img/products/coturno_emo.jpg",
+        "category": "calcado",
+        "sizes": ["34", "35", "36", "37", "38", "39", "40", "41", "42"],
+        "colors": ["Preto", "Bordô"]
+    },
+    {
+        "id": 5,
+        "name": "Moletom Oversized Dark",
+        "price": 250.00,
+        "description": "Moletom oversized com capuz e estampa dark, ideal para os dias frios.",
+        "image": "./src/img/products/moletom_dark.webp",
+        "category": "roupa",
+        "sizes": ["M", "G", "GG", "XG"],
+        "colors": ["Preto", "Cinza"]
+    }
+]
